@@ -1,0 +1,7 @@
+{
+  "name": "gateEase",
+  "description": "A smart, secure, and paperless hostel gate pass management system with role-based access for Students, Wardens, and Gatekeepers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
